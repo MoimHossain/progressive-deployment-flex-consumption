@@ -10,6 +10,7 @@ This presents a significant challenge for organizations that have adopted progre
 
 This repository demonstrates an innovative approach to achieving progressive deployments for Azure Functions Flex Consumption by leveraging **Azure API Management (APIM) backend pools** as the traffic routing mechanism. Instead of relying on native deployment slots, we architect a solution that uses two separate function apps and orchestrates traffic distribution through APIM.
 
+
 ### Architecture Overview
 
 The solution consists of:
